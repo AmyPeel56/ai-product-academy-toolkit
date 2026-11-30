@@ -6,6 +6,10 @@ By **[Dr. Marily Nika](ABOUT.md)** — AI product leader, builder, educator and 
 
 Use this toolkit to move from *Can the model do it?* to *Should we ship it, and how will we know?*
 
+## New: Professional Identity Eval
+
+**[Generate your next professional bio →](skills/professional-identity-eval/README.md)** — a free, no-code AI bio builder for anyone between jobs or starting a new chapter. Generate LinkedIn headlines, X bios, and a shareable evaluation scorecard without relying on an employer's name.
+
 ## Choose your starting point
 
 - **Frameworks:** practical templates and review kits for humans.
