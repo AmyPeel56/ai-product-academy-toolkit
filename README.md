@@ -92,5 +92,8 @@ I'm Dr. Marily Nika, an AI product leader, builder, educator and founder of AI P
 ## Contributions
 Suggestions and corrections are welcome through GitHub issues. Do not upload confidential, customer or employer-owned material.
 
-## Reuse
-Copyright © 2026 Dr. Marily Nika / AI Product Academy. License to be chosen before public reuse or redistribution.
+## License
+
+Build with these resources — including products you charge for. Credit **Dr. Marily Nika / AI Product Academy** and [link back to this toolkit](https://github.com/marilynika/ai-product-academy-toolkit). Don't republish the raw materials as a competing library or dataset, imply endorsement or certification, or imitate anyone's identity or voice. Paid courses and private training content aren't included. Full terms in [`LICENSE`](LICENSE).
+
+This is a custom community license (not an OSI-approved open-source license).
