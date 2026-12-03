@@ -4,7 +4,7 @@ A browser-only exercise from [AI Product Academy](https://aiproductacademy.com).
 
 ## Your mission
 
-Make a copy of the toolkit, adapt an AI PRD for a fictional feature, and practice proposing and reviewing a change. Keep all workshop edits in **your own fork**. Please don't open practice issues or pull requests against the original toolkit.
+Fork the toolkit and create your very first project README. Learn how to create a file, use Markdown, preview your work and make a commit. Keep all workshop edits in **your own fork**. Please don't open practice issues or pull requests against the original toolkit.
 
 ## 1. Find, save and fork
 
@@ -13,7 +13,58 @@ Make a copy of the toolkit, adapt an AI PRD for a fictional feature, and practic
 3. Click **Fork** → select your personal account as Owner → **Create fork**. Keep the default name and copy the default branch.
 4. Confirm the repository header now shows YOUR-USERNAME/ai-product-academy-toolkit, with a reference to the original toolkit. The whole repo is forked, not just this file.
 
-## 2. Adapt an actual PRD
+## 2. Create your first README (5–8 minutes)
+
+A README is the front door to a project. You don't need to have built the product yet: describe an idea for something you would like to build.
+
+1. Open the **Code** tab of **your own fork**.
+2. Click **Add file → Create new file**.
+3. In the filename field, enter `my-first-project/README.md`. This creates a folder and a README inside it without overwriting the original toolkit README.
+4. Copy the Markdown below and replace the example with your own fictional product idea.
+5. Click **Preview** to see the formatted document.
+6. Click **Commit changes**. Enter the commit message `Add my first project README` and commit directly to your fork's main branch.
+7. Open your new README and share its URL in the workshop completion form or chat.
+
+### Copy and personalize this README
+
+~~~markdown
+# AI Feedback Copilot
+
+## What is it?
+An AI tool that summarizes customer feedback for product teams.
+
+## Who is it for?
+Product managers who receive feedback from multiple channels.
+
+## What problem does it solve?
+PMs spend too much time manually identifying recurring themes.
+
+## What I want to build
+- [ ] Summarize customer feedback
+- [ ] Identify recurring pain points
+- [ ] Link insights to supporting customer comments
+
+## How will I measure success?
+Reduce the time spent synthesizing feedback by 50% (a proposed target).
+
+## What's next?
+Build a prototype using fictional customer feedback.
+
+## Credits
+Inspired by [Dr. Marily Nika / AI Product Academy Toolkit](https://github.com/marilynika/ai-product-academy-toolkit).
+~~~
+
+### Optional: use AI to help write your README
+
+Paste this prompt into ChatGPT or another AI assistant, then copy the resulting Markdown into GitHub:
+
+> I am a product manager learning GitHub. My fictional product idea is [your idea]. Write a short project README in Markdown with a title, a one-sentence description, target users, the problem, three feature ideas formatted as unchecked checkboxes, a proposed success metric and a next step. Do not invent evidence or claim the product has been built. Return only the Markdown.
+
+### Your workshop deliverable
+
+A link to your own `my-first-project/README.md`. You have now forked a repository, created a Markdown file and committed a change — without writing code.
+
+## Optional extension: Adapt an AI PRD
 
 In your fork, open [templates/ai-prd.md](../templates/ai-prd.md). Click the pencil icon. Replace the placeholders in the feature title and section 1 with your own fictional idea, or use the example below. Leave the other sections as a reusable template.
 
@@ -26,7 +77,7 @@ In your fork, open [templates/ai-prd.md](../templates/ai-prd.md). Click the penc
 
 Use **Preview** to inspect your Markdown. Click **Commit changes**, name the commit `Personalize AI PRD for feedback copilot` (or your own feature), and commit directly to **your fork's main branch**. Open the commit history to see what changed.
 
-## 3. Translate a product problem into an issue
+## Optional extension: Translate a product problem into an issue
 
 Use this mini form to define the next product decision. Write in your own notes or, if you have enabled Issues in your fork (Settings → General → Features → Issues), create an issue **there**.
 
@@ -42,7 +93,7 @@ Use this mini form to define the next product decision. Write in your own notes 
 
 Example: "Require source quotes for AI-generated feedback themes." A PM needs evidence for each theme; otherwise the model might invent customer feedback. Given a theme with no supporting feedback, when the summary is generated, then mark it as unverified and do not show fabricated quotes.
 
-## 4. Review a change (optional live demo)
+## Optional extension: Review a change (live demo)
 
 In your own fork, edit the PRD again, add one acceptance criterion, and choose the option to create a new branch when committing. Name it `practice/source-evidence`. Start a pull request, ensuring **both base repository and head repository are your own fork**, base branch `main`, compare branch `practice/source-evidence`. Do not submit a practice PR to the original toolkit.
 
