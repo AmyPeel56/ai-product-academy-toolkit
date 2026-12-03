@@ -74,4 +74,12 @@ In Files changed, inspect the additions and deletions. In the conversation or a 
 - [Agent skills](../skills/) — reusable instructions for compatible AI tools.
 - [Free masterclasses](../masterclasses/README.md) — choose your next hands-on lesson.
 
-**Privacy:** A fork of this public repo is public. Use fictional or non-confidential information only. Keep attribution and follow the [toolkit license](../LICENSE). Do not upload employer IP, customer data, credentials or private PRDs.
+**Privacy:** A fork of this public repo is public. Use fictional or non-confidential information only. Do not upload employer IP, customer data, credentials or private PRDs.
+
+## License
+
+© 2026 Dr. Marily Nika / AI Product Academy. Build with these resources — including products you charge for. You may fork, adapt and use them in personal, academic, internal or commercial projects, subject to the [AI Product Academy Toolkit Community License](../LICENSE).
+
+When sharing substantial adaptations publicly, retain the copyright notice, identify your changes, and credit **Dr. Marily Nika / AI Product Academy** with a link to the [original toolkit](https://github.com/marilynika/ai-product-academy-toolkit). Do not republish the raw materials as a competing library or dataset, imply endorsement or certification, or impersonate anyone. Paid courses and private training materials are not included.
+
+This is a custom community license, not an OSI-approved open-source license. [Read the full terms](../LICENSE).
