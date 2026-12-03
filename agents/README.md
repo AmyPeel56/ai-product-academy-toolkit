@@ -1,6 +1,6 @@
 # AI Product Academy Agent Lab
 
-Nine runnable, model-backed product management assistants with a shared Python CLI. These are focused single-workflow agents, not autonomous tool-using systems or hosted services. Each has its own instructions and fictional example. By [Dr. Marily Nika](../ABOUT.md).
+Eight runnable, model-backed product management assistants with a shared Python CLI. These are focused single-workflow agents, not autonomous tool-using systems or hosted services. Each has its own instructions and fictional example. By [Dr. Marily Nika](../ABOUT.md).
 
 | Agent | Purpose | Portable skill |
 |---|---|---|
@@ -10,7 +10,6 @@ Nine runnable, model-backed product management assistants with a shared Python C
 | [Minimum Viable Quality Agent](minimum-viable-quality/README.md) | Propose context-sensitive minimum quality gates | [SKILL.md](../skills/minimum-viable-quality/SKILL.md) |
 | [AI User Research Agent](ai-user-research/README.md) | Synthesize qualitative user research | [SKILL.md](../skills/ai-user-research/SKILL.md) |
 | [Agent Readiness Reviewer](agent-readiness-reviewer/README.md) | Assess autonomy, permissions and recovery risks | [SKILL.md](../skills/agent-readiness-reviewer/SKILL.md) |
-| [AI PM Interview Coach](ai-pm-interview-coach/README.md) | Practice AI PM interview reasoning | [SKILL.md](../skills/ai-pm-interview-coach/SKILL.md) |
 | [AI Product Metrics Agent](ai-product-metrics/README.md) | Design product, quality and guardrail metrics | [SKILL.md](../skills/ai-product-metrics/SKILL.md) |
 | [AI PM Twin](ai-pm-twin/README.md) | Support product decisions and weekly planning | [SKILL.md](../skills/ai-pm-twin/SKILL.md) |
 

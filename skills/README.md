@@ -8,7 +8,6 @@ Ten portable skills for compatible coding agents, including a no-code career-tra
 - [Minimum Viable Quality Agent](minimum-viable-quality/SKILL.md)
 - [AI User Research Agent](ai-user-research/SKILL.md)
 - [Agent Readiness Reviewer](agent-readiness-reviewer/SKILL.md)
-- [AI PM Interview Coach](ai-pm-interview-coach/SKILL.md)
 - [AI Product Metrics Agent](ai-product-metrics/SKILL.md)
 - [AI PM Twin](ai-pm-twin/SKILL.md)
 

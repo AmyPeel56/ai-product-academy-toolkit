@@ -5,9 +5,9 @@ from pathlib import Path
 import run
 
 class RunnerTests(unittest.TestCase):
-    def test_all_nine_agents(self):
+    def test_all_eight_agents(self):
         folders = [p for p in run.ROOT.iterdir() if (p / "instructions.md").is_file()]
-        self.assertGreaterEqual(len(folders), 9)
+        self.assertGreaterEqual(len(folders), 8)
         for p in folders:
             system, data = run.build_messages(p.name, run.read_text(p / "example.md"))
             self.assertIn("Never invent", system)
