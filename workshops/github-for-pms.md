@@ -9,7 +9,7 @@ Create your first introduction in your own fork of the toolkit. Learn how to sta
 1. Open the [AI Product Academy Toolkit](https://github.com/marilynika/ai-product-academy-toolkit) and sign in to GitHub.
 2. Click **Star** if you'd like to bookmark the toolkit.
 3. Click **Fork**, select your personal account as Owner and click **Create fork**.
-4. In **your own fork**, click **Add file → Create new file**.
+4. Return to **your own fork's main repository page** by clicking its repository name at the top, then the **Code** tab. Verify that the owner is your GitHub username. Above the list of files, click **Add file → Create new file** (on smaller screens, look for the **+** button). If you still cannot find it, append `/new/main` to your fork's main repository URL, for example `https://github.com/YOUR-USERNAME/ai-product-academy-toolkit/new/main` (replace YOUR-USERNAME with your actual username).
 5. Enter `about-me/README.md` as the filename. This creates a folder with your introduction without replacing the original README.
 6. Copy the template below and personalize it.
 
